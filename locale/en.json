@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Token Stats",
+    "description": "Usage, cache hit rate, output speed (TPS) and first-token latency (TTFT) across all sessions, bucketed by day, week, month and year, with a provider filter and a provider/model breakdown in a sidebar panel."
+  }
+}

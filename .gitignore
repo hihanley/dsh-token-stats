@@ -1,0 +1,29 @@
+# 依赖
+node_modules/
+.pnpm-store/
+.pnpm/
+
+# npm 锁文件（这两个插件没有 devDependencies，不需要锁）
+package-lock.json
+
+# 构建中间产物 / 缓存
+dist/
+build/
+coverage/
+*.tsbuildinfo
+
+# 打包产物
+*.tgz
+*.tar.gz
+
+# 日志
+*.log
+npm-debug.log*
+pnpm-debug.log*
+
+# 编辑器 / 系统
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp

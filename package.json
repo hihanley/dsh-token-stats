@@ -1,0 +1,54 @@
+{
+  "name": "@hihanley/dsh-token-stats",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Token statistics for DeepSeek Harness: usage, cache hit rate, TPS and TTFT by day, week, month and year, with a provider breakdown and a sidebar panel.",
+  "license": "MIT",
+  "author": "hanley",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/hihanley/dsh-token-stats.git"
+  },
+  "homepage": "https://github.com/hihanley/dsh-token-stats#readme",
+  "bugs": {
+    "url": "https://github.com/hihanley/dsh-token-stats/issues"
+  },
+  "keywords": [
+    "dsh",
+    "deepseek-harness",
+    "plugin",
+    "token-usage",
+    "statistics",
+    "cache-hit-rate",
+    "tps",
+    "ttft"
+  ],
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true
+    }
+  },
+  "engines": {
+    "node": ">=22.19"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Token 统计",
+    "description": "按日、周、月、年统计所有会话的 Token 用量、缓存命中率、输出速度（TPS）与首 Token 延迟（TTFT），支持按 Provider 筛选并查看 Provider/模型明细，左侧栏提供统计面板。"
+  }
+}
